@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Consulta por Cédula</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="logo.svg" alt="Logo" id="logo" />
+  </header>
+
+  <main>
+    <section class="search">
+      <label for="cedula">Introduzca Cédula:</label>
+      <div class="input-row">
+        <input id="cedula" placeholder="Ej: 12345678" />
+        <button id="buscar">Buscar</button>
+      </div>
+      <p id="mensaje" class="info"></p>
+    </section>
+
+    <section class="result" id="result">
+      <h2>Resultado</h2>
+      <table id="result-table">
+        <tbody>
+          <!-- filas generadas por JavaScript -->
+        </tbody>
+      </table>
+    </section>
+
+    <section class="notes">
+      <p>Si necesita actualizar los datos desde Excel, edite <code>datos.xlsx</code> y ejecute <code>convert_excel_to_json.py</code> para regenerar <code>datos.json</code>.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

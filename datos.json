@@ -1,0 +1,30 @@
+[
+  {
+    "CEDULA":"12345678",
+    "NOMBRE":"María Pérez",
+    "TPERSONA":"Natural",
+    "CARGO":"Doctora",
+    "CARGO2":"",
+    "DEPENDENCIA":"Hospital Central",
+    "DEPENDENCIA2":"",
+    "CAUSA":"Nombramiento",
+    "QNA_MOV":"01",
+    "AÑO_MOV":2023,
+    "ENTIDAD":"Salud",
+    "ENTIDAD2":""
+  },
+  {
+    "CEDULA":"87654321",
+    "NOMBRE":"Juan López",
+    "TPERSONA":"Jurídica",
+    "CARGO":"Director",
+    "CARGO2":"Gerente",
+    "DEPENDENCIA":"Oficina Central",
+    "DEPENDENCIA2":"Departamento A",
+    "CAUSA":"Promoción",
+    "QNA_MOV":"15",
+    "AÑO_MOV":2024,
+    "ENTIDAD":"Educación",
+    "ENTIDAD2":"Unidad B"
+  }
+]
